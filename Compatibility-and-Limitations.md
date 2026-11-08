@@ -1,3 +1,5 @@
+[← Guide home](https://github.com/Mikaaah/UltraTerraForged-Streams-Currents/wiki) · [Project](https://github.com/Mikaaah/UltraTerraForged-Streams-Currents) · [Get help](https://github.com/Mikaaah/UltraTerraForged-Streams-Currents/issues)
+
 # Compatibility & Limitations
 
 ## Limitations
@@ -12,10 +14,10 @@ The current adapter requires an active UltraTerraForged Overworld using raised w
 
 ## Tested dependency versions
 
-See [Getting Started](Getting-Started) for the specific versions documented by this repository. Newer dependency versions are not automatically guaranteed to work.
+See [Getting Started](https://github.com/Mikaaah/UltraTerraForged-Streams-Currents/wiki/Getting-Started) for the specific versions documented by this repository. Newer dependency versions are not automatically guaranteed to work.
 
 ## Bugs outside this add-on's scope
 
 Native UltraTerraForged terrain can contain uneven river heights or disconnected water. This adapter adds *currents*, not complete watershed or carving compatibility. Saved terrain, player edits, and other world-generation mods can differ from generated water estimates.
 
-[← Wiki Home](Home)
+[← Wiki Home](https://github.com/Mikaaah/UltraTerraForged-Streams-Currents/wiki/Home)

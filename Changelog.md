@@ -1,3 +1,5 @@
+[← Guide home](https://github.com/Mikaaah/UltraTerraForged-Streams-Currents/wiki) · [Project](https://github.com/Mikaaah/UltraTerraForged-Streams-Currents) · [Get help](https://github.com/Mikaaah/UltraTerraForged-Streams-Currents/issues)
+
 # Changelog
 
 ## 0.2.0-beta
@@ -9,4 +11,4 @@
 
 ---
 
-[← Wiki Home](Home) · [Canonical changelog](https://github.com/Mikaaah/UltraTerraForged-Streams-Currents/blob/main/CHANGELOG.md)
+[← Wiki Home](https://github.com/Mikaaah/UltraTerraForged-Streams-Currents/wiki/Home) · [Canonical changelog](https://github.com/Mikaaah/UltraTerraForged-Streams-Currents/blob/main/CHANGELOG.md)

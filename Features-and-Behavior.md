@@ -1,3 +1,5 @@
+[← Guide home](https://github.com/Mikaaah/UltraTerraForged-Streams-Currents/wiki) · [Project](https://github.com/Mikaaah/UltraTerraForged-Streams-Currents) · [Get help](https://github.com/Mikaaah/UltraTerraForged-Streams-Currents/issues)
+
 # Features and behavior
 
 - Adds height-aware Streams currents to UltraTerraForged’s native river paths.

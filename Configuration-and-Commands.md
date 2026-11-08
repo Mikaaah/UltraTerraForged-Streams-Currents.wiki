@@ -1,3 +1,5 @@
+[← Guide home](https://github.com/Mikaaah/UltraTerraForged-Streams-Currents/wiki) · [Project](https://github.com/Mikaaah/UltraTerraForged-Streams-Currents) · [Get help](https://github.com/Mikaaah/UltraTerraForged-Streams-Currents/issues)
+
 # Configuration and commands
 
 Settings are in `config/utfstreams-common.toml`:

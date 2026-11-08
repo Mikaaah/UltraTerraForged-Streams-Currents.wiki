@@ -10,12 +10,12 @@ Bring Streams Reflowing currents to UltraTerraForged’s native rivers, with hei
 
 **Version 0.2.1-beta** · Minecraft 1.21.1 · NeoForge · Java 21.
 
-- [Getting started](Getting-Started)
-- [Features and behavior](Features-and-Behavior)
-- [Configuration and commands](Configuration-and-Commands)
-- [Compatibility](Compatibility-and-Limitations)
-- [Troubleshooting](Troubleshooting)
-- [Changelog](Changelog)
+- [Getting started](https://github.com/Mikaaah/UltraTerraForged-Streams-Currents/wiki/Getting-Started)
+- [Features and behavior](https://github.com/Mikaaah/UltraTerraForged-Streams-Currents/wiki/Features-and-Behavior)
+- [Configuration and commands](https://github.com/Mikaaah/UltraTerraForged-Streams-Currents/wiki/Configuration-and-Commands)
+- [Compatibility](https://github.com/Mikaaah/UltraTerraForged-Streams-Currents/wiki/Compatibility-and-Limitations)
+- [Troubleshooting](https://github.com/Mikaaah/UltraTerraForged-Streams-Currents/wiki/Troubleshooting)
+- [Changelog](https://github.com/Mikaaah/UltraTerraForged-Streams-Currents/wiki/Changelog)
 
 [← Wiki home](https://github.com/Mikaaah/UltraTerraForged-Streams-Currents/wiki/Home)
 

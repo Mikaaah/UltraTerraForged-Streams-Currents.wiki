@@ -1,3 +1,5 @@
+[← Guide home](https://github.com/Mikaaah/UltraTerraForged-Streams-Currents/wiki) · [Project](https://github.com/Mikaaah/UltraTerraForged-Streams-Currents) · [Get help](https://github.com/Mikaaah/UltraTerraForged-Streams-Currents/issues)
+
 # Getting Started
 
 ## Requirements
@@ -33,8 +35,8 @@ The operator command `/utfstreams status` reports whether the adapter is active.
 
 ## Next steps
 
-- [Features & Behavior](Features-and-Behavior) — what the adapter does.
-- [Configuration & Commands](Configuration-and-Commands) — settings and diagnostics.
-- [Compatibility & Limitations](Compatibility-and-Limitations) — what this add-on does not fix.
+- [Features & Behavior](https://github.com/Mikaaah/UltraTerraForged-Streams-Currents/wiki/Features-and-Behavior) — what the adapter does.
+- [Configuration & Commands](https://github.com/Mikaaah/UltraTerraForged-Streams-Currents/wiki/Configuration-and-Commands) — settings and diagnostics.
+- [Compatibility & Limitations](https://github.com/Mikaaah/UltraTerraForged-Streams-Currents/wiki/Compatibility-and-Limitations) — what this add-on does not fix.
 
-[← Wiki Home](Home)
+[← Wiki Home](https://github.com/Mikaaah/UltraTerraForged-Streams-Currents/wiki/Home)
